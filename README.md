@@ -18,9 +18,9 @@
 
 <!-- calendar:start -->
 
-## 2026 (3편)
+## 2026 (4편)
 
-### 11월 (3편)
+### 11월 (4편)
 
 <table>
 <tr><th width="110">일</th><th width="110">월</th><th width="110">화</th><th width="110">수</th><th width="110">목</th><th width="110">금</th><th width="110">토</th></tr>
@@ -56,7 +56,7 @@
 <td align="center" valign="top">23</td>
 <td align="center" valign="top">24<br><a href="https://github.com/jongfeel/movie-log/issues/1"><img src="https://github.com/user-attachments/assets/5129c1ef-9dd1-4930-8cc0-fcbd7a11c3e8" width="90" alt="더 랍스터 (The Lobster)"></a></td>
 <td align="center" valign="top">25<br><a href="https://github.com/jongfeel/movie-log/issues/3"><img src="https://github.com/user-attachments/assets/7e3b9268-539a-43b0-b448-8c2e8ce60dfe" width="90" alt="눈 내리는 여름, 너에게 (Snow in June)"></a></td>
-<td align="center" valign="top">26</td>
+<td align="center" valign="top">26<br><a href="https://github.com/jongfeel/movie-log/issues/8"><img src="https://github.com/user-attachments/assets/22babe49-acc0-493e-8028-0be18435bfb8" width="90" alt="미트 페어런츠4 (Focker In-Law)"></a></td>
 <td align="center" valign="top">27</td>
 <td align="center" valign="top">28</td>
 </tr>
