@@ -18,9 +18,9 @@
 
 <!-- calendar:start -->
 
-## 2026 (5편)
+## 2026 (6편)
 
-### 11월 (5편)
+### 11월 (6편)
 
 <table>
 <tr><th width="110">일</th><th width="110">월</th><th width="110">화</th><th width="110">수</th><th width="110">목</th><th width="110">금</th><th width="110">토</th></tr>
@@ -61,7 +61,7 @@
 <td align="center" valign="top">28</td>
 </tr>
 <tr>
-<td align="center" valign="top">29</td>
+<td align="center" valign="top">29<br><a href="https://github.com/jongfeel/movie-log/issues/11"><img src="https://github.com/user-attachments/assets/57409a7d-8f6b-4144-a7ca-f2bb4fdb4143" width="90" alt="헥스: 마녀왕국 (Hexed)"></a></td>
 <td align="center" valign="top">30</td>
 <td align="center" valign="top"></td>
 <td align="center" valign="top"></td>
