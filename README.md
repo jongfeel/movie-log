@@ -18,9 +18,9 @@
 
 <!-- calendar:start -->
 
-## 2026 (6편)
+## 2026 (7편)
 
-### 11월 (6편)
+### 11월 (7편)
 
 <table>
 <tr><th width="110">일</th><th width="110">월</th><th width="110">화</th><th width="110">수</th><th width="110">목</th><th width="110">금</th><th width="110">토</th></tr>
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="center" valign="top">29<br><a href="https://github.com/jongfeel/movie-log/issues/11"><img src="https://github.com/user-attachments/assets/57409a7d-8f6b-4144-a7ca-f2bb4fdb4143" width="90" alt="헥스: 마녀왕국 (Hexed)"></a></td>
-<td align="center" valign="top">30</td>
+<td align="center" valign="top">30<br><a href="https://github.com/jongfeel/movie-log/issues/12"><img src="https://github.com/user-attachments/assets/4b5f5f00-c3c7-4d1a-8fa8-ed9e9c3901f7" width="90" alt="슬픈 열대 (Tristes Tropiques)"></a></td>
 <td align="center" valign="top"></td>
 <td align="center" valign="top"></td>
 <td align="center" valign="top"></td>
