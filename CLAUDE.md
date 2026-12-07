@@ -32,11 +32,18 @@ YAML 문법 오류가 있으면 GitHub가 폼 전체를 무시해서 템플릿 �
 2. `gh issue develop {ISSUE_NUMBER} --repo jongfeel/movie-log --checkout`
 3. `node scripts/calendar.mjs add {ISSUE_NUMBER}`
    - 관람일이나 포스터 오류가 나면 멈추고 사용자에게 알린다. 값을 추측하지 않는다.
-4. 본문의 관람일을 issue의 **Start date** field에 넣는다. (issue type은 `Movie`)
+4. 본문의 관람일과 관람 장소(지점명)를 issue의 **Start date**, **Theater** field에 넣는다. (issue type은 `Movie`)
    - issue id: `gh issue view {ISSUE_NUMBER} --repo jongfeel/movie-log --json id --jq .id`
-   - 설정 (`dateValue`는 3번에서 `movies.json`에 기록된 `watched`):
+   - **Theater** 지점명 추출: 본문의 **관람 장소**에서 멀티플렉스 브랜드(`CGV`, `롯데시네마`, `메가박스`, `씨네큐` 등)를 제외한 지점명만 사용한다. (예: `CGV 청라` → `청라`). 관람 장소가 비어 있으면 추측하지 않고 `Theater` 설정을 생략한다.
+   - **Theater** 옵션 조회 (`id: 50967724`, `fieldId: "IFSS_kgDOAwm0rA"`):
      ```
-     gh api graphql -f query='mutation{setIssueFieldValue(input:{issueId:"{ISSUE_ID}",issueFields:[{fieldId:"IFD_kgDOAvfIMQ",dateValue:"{YYYY-MM-DD}"}]}){issue{number}}}'
+     gh api /user/issue-fields --jq '.[] | select(.id == 50967724) | .options'
+     ```
+   - 해당 지점이 옵션에 없으면 REST API `PATCH /user/issue-fields/50967724`로 추가한다 (`color: "gray"`). **기존 옵션은 반드시 `id`를 포함해 모두 함께 전달해야** 기존 issue 값이 유지된다. (GraphQL `updateIssueField`는 기존 옵션을 덮어쓰므로 사용하지 않는다.)
+   - `Theater` 옵션 GraphQL `id` 조회 후 `Start date`와 함께 설정 (`dateValue`는 3번에서 `movies.json`에 기록된 `watched`):
+     ```
+     gh api graphql -f query='{repository(owner:"jongfeel",name:"movie-log"){issueFields(first:20){nodes{... on IssueFieldSingleSelect{id name options{id name}}}}}}'
+     gh api graphql -f query='mutation{setIssueFieldValue(input:{issueId:"{ISSUE_ID}",issueFields:[{fieldId:"IFD_kgDOAvfIMQ",dateValue:"{YYYY-MM-DD}"},{fieldId:"IFSS_kgDOAwm0rA",singleSelectOptionId:"{OPTION_ID}"}]}){issue{number}}}'
      ```
    - 확인: `gh api repos/jongfeel/movie-log/issues/{ISSUE_NUMBER} --jq '{type:.type.name,issue_field_values}'`
    - 여러 편이면 issue마다 실행한다.
