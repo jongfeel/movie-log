@@ -18,9 +18,9 @@
 
 <!-- calendar:start -->
 
-## 2026 (9편)
+## 2026 (10편)
 
-### 12월 (2편)
+### 12월 (3편)
 
 <table>
 <tr><th width="110">일</th><th width="110">월</th><th width="110">화</th><th width="110">수</th><th width="110">목</th><th width="110">금</th><th width="110">토</th></tr>
@@ -29,7 +29,7 @@
 <td align="center" valign="top"></td>
 <td align="center" valign="top">1<br><a href="https://github.com/jongfeel/movie-log/issues/15"><img src="https://github.com/user-attachments/assets/66510ade-bb05-4c17-b712-fc12523a1784" width="90" alt="완벽한 집 (My Home)"></a></td>
 <td align="center" valign="top">2<br><a href="https://github.com/jongfeel/movie-log/issues/16"><img src="https://github.com/user-attachments/assets/c06ea771-793f-4ee5-b80a-f1c3af5b4484" width="90" alt="머지않아 이별입니다 (Until We Meet Again)"></a></td>
-<td align="center" valign="top">3</td>
+<td align="center" valign="top">3<br><a href="https://github.com/jongfeel/movie-log/issues/18"><img src="https://github.com/user-attachments/assets/c15e4146-41a5-46d2-8fdf-e43ef1e9c63c" width="90" alt="베헤모스! (Behemoth!)"></a></td>
 <td align="center" valign="top">4</td>
 <td align="center" valign="top">5</td>
 </tr>
