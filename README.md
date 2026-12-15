@@ -18,9 +18,9 @@
 
 <!-- calendar:start -->
 
-## 2026 (11편)
+## 2026 (12편)
 
-### 12월 (4편)
+### 12월 (5편)
 
 <table>
 <tr><th width="110">일</th><th width="110">월</th><th width="110">화</th><th width="110">수</th><th width="110">목</th><th width="110">금</th><th width="110">토</th></tr>
@@ -34,7 +34,7 @@
 <td align="center" valign="top">5</td>
 </tr>
 <tr>
-<td align="center" valign="top">6</td>
+<td align="center" valign="top">6<br><a href="https://github.com/jongfeel/movie-log/issues/20"><img src="https://github.com/user-attachments/assets/6a733d59-fe83-4b5f-8e46-0a589a305c65" width="90" alt="폴: 600미터 (The Fall)"></a></td>
 <td align="center" valign="top">7</td>
 <td align="center" valign="top">8</td>
 <td align="center" valign="top">9</td>
