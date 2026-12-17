@@ -18,9 +18,9 @@
 
 <!-- calendar:start -->
 
-## 2026 (13편)
+## 2026 (14편)
 
-### 12월 (6편)
+### 12월 (7편)
 
 <table>
 <tr><th width="110">일</th><th width="110">월</th><th width="110">화</th><th width="110">수</th><th width="110">목</th><th width="110">금</th><th width="110">토</th></tr>
@@ -36,7 +36,7 @@
 <tr>
 <td align="center" valign="top">6<br><a href="https://github.com/jongfeel/movie-log/issues/20"><img src="https://github.com/user-attachments/assets/6a733d59-fe83-4b5f-8e46-0a589a305c65" width="90" alt="폴: 600미터 (The Fall)"></a></td>
 <td align="center" valign="top">7<br><a href="https://github.com/jongfeel/movie-log/issues/22"><img src="https://github.com/user-attachments/assets/8acf202a-1ba3-4123-8fe8-fe50cd1ce9c7" width="90" alt="뉘른베르크 (Nuremberg)"></a></td>
-<td align="center" valign="top">8</td>
+<td align="center" valign="top">8<br><a href="https://github.com/jongfeel/movie-log/issues/23"><img src="https://github.com/user-attachments/assets/86a0f5da-09db-457d-8c6a-3416b1ba9d06" width="90" alt="완벽한 초대 (The Invite)"></a></td>
 <td align="center" valign="top">9</td>
 <td align="center" valign="top">10</td>
 <td align="center" valign="top">11</td>
