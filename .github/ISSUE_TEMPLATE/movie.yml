@@ -6,13 +6,13 @@ body:
     id: watched
     attributes:
       label: 관람일
-      description: 극장 관람일, YYYY-MM-DD 형식 (OTT 관람 시 비워 두고 아래 OTT 관람일에 적어 주세요)
+      description: 극장 관람일, YYYY-MM-DD 형식 (극장에서 본 경우 적어 주세요)
       placeholder: "2026-11-08"
   - type: input
     id: ott_watched
     attributes:
       label: OTT 관람일
-      description: OTT로 관람한 경우 적어 주세요. YYYY-MM-DD 형식
+      description: OTT 관람일, YYYY-MM-DD 형식 (OTT로 본 경우 적어 주세요)
       placeholder: "2026-12-06"
   - type: input
     id: released

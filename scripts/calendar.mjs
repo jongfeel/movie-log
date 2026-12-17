@@ -24,18 +24,29 @@ function cleanValue(value) {
   return !value || value === '_No response_' ? '' : value;
 }
 
-export function parseIssue({ number, title, body }) {
-  const watched = cleanValue(section(body, '관람일')) || cleanValue(section(body, 'OTT 관람일'));
-  const date = new Date(`${watched}T00:00:00Z`);
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(watched) || Number.isNaN(+date) || date.toISOString().slice(0, 10) !== watched) {
-    throw new Error(`#${number}: 관람일(또는 OTT 관람일)이 올바르지 않습니다: "${watched}"`);
+function validateDate(number, label, value) {
+  const date = new Date(`${value}T00:00:00Z`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || Number.isNaN(+date) || date.toISOString().slice(0, 10) !== value) {
+    throw new Error(`#${number}: ${label}이 올바르지 않습니다: "${value}"`);
   }
+  return value;
+}
+
+export function parseIssue({ number, title, body }) {
+  const fields = [
+    ['관람일', cleanValue(section(body, '관람일'))],
+    ['OTT 관람일', cleanValue(section(body, 'OTT 관람일'))],
+  ].filter(([, v]) => v);
+  if (!fields.length) {
+    throw new Error(`#${number}: 관람일 또는 OTT 관람일이 비어 있습니다.`);
+  }
+  const dates = [...new Set(fields.map(([label, value]) => validateDate(number, label, value)))];
   const text = section(body, '포스터');
   // Markdown 이미지, <img>, 한 줄 URL 중 먼저 나온 것을 사용한다.
   const m = text.match(/!\[[^\]]*\]\(\s*(https:\/\/[^\s)]+)|<img\b[^>]*?\bsrc=["'](https:\/\/[^"']+)|^(https:\/\/\S+)$/im);
   const poster = m?.[1] ?? m?.[2] ?? m?.[3];
   if (!poster) throw new Error(`#${number}: 포스터 칸에서 이미지를 찾지 못했습니다.`);
-  return { issue: number, title: title.trim(), watched, poster };
+  return dates.map((watched) => ({ issue: number, title: title.trim(), watched, poster }));
 }
 
 function renderMonth(y, m, movies) {
@@ -89,8 +100,8 @@ function main([cmd, ...args]) {
         { encoding: 'utf8' },
       ));
       if (issue.author.login !== OWNER) throw new Error(`#${n}: ${OWNER}이 작성한 issue가 아닙니다.`);
-      const movie = parseIssue(issue);
-      movies = [...movies.filter((v) => v.issue !== movie.issue), movie];
+      const entries = parseIssue(issue);
+      movies = [...movies.filter((v) => v.issue !== issue.number), ...entries];
     }
     movies.sort(byDate);
   } else if (cmd !== 'build') {
