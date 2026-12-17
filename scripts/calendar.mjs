@@ -34,19 +34,32 @@ function validateDate(number, label, value) {
 
 export function parseIssue({ number, title, body }) {
   const fields = [
-    ['관람일', cleanValue(section(body, '관람일'))],
-    ['OTT 관람일', cleanValue(section(body, 'OTT 관람일'))],
+    ['관람일', cleanValue(section(body, '관람일')), false],
+    ['OTT 관람일', cleanValue(section(body, 'OTT 관람일')), true],
   ].filter(([, v]) => v);
   if (!fields.length) {
     throw new Error(`#${number}: 관람일 또는 OTT 관람일이 비어 있습니다.`);
   }
-  const dates = [...new Set(fields.map(([label, value]) => validateDate(number, label, value)))];
+  const seen = new Set();
+  const dates = [];
+  for (const [label, value, ott] of fields) {
+    const watched = validateDate(number, label, value);
+    if (seen.has(watched)) continue;
+    seen.add(watched);
+    dates.push(ott ? { watched, ott: true } : { watched });
+  }
   const text = section(body, '포스터');
   // Markdown 이미지, <img>, 한 줄 URL 중 먼저 나온 것을 사용한다.
   const m = text.match(/!\[[^\]]*\]\(\s*(https:\/\/[^\s)]+)|<img\b[^>]*?\bsrc=["'](https:\/\/[^"']+)|^(https:\/\/\S+)$/im);
   const poster = m?.[1] ?? m?.[2] ?? m?.[3];
   if (!poster) throw new Error(`#${number}: 포스터 칸에서 이미지를 찾지 못했습니다.`);
-  return dates.map((watched) => ({ issue: number, title: title.trim(), watched, poster }));
+  return dates.map(({ watched, ott }) => ({
+    issue: number,
+    title: title.trim(),
+    watched,
+    poster,
+    ...(ott ? { ott: true } : {}),
+  }));
 }
 
 function renderMonth(y, m, movies) {
@@ -66,7 +79,10 @@ function renderMonth(y, m, movies) {
       const valid = day >= 1 && day <= last;
       const posters = movies
         .filter((v) => valid && +v.watched.slice(8) === day)
-        .map((v) => `<br><a href="https://github.com/${REPO}/issues/${v.issue}"><img src="${esc(v.poster)}" width="90" alt="${esc(v.title)}"></a>`);
+        .map((v) => {
+          const img = `<a href="https://github.com/${REPO}/issues/${v.issue}"><img src="${esc(v.poster)}" width="90" alt="${esc(v.title)}"></a>`;
+          return `<br>${img}${v.ott ? '<br><sub><code>OTT</code></sub>' : ''}`;
+        });
       out.push(`<td align="center" valign="top">${valid ? day : ''}${posters.join('')}</td>`);
     }
     out.push('</tr>');
