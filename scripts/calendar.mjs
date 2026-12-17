@@ -20,11 +20,15 @@ function section(body, name) {
   return hit ? hit.split('\n').slice(1).join('\n').trim() : '';
 }
 
+function cleanValue(value) {
+  return !value || value === '_No response_' ? '' : value;
+}
+
 export function parseIssue({ number, title, body }) {
-  const watched = section(body, '관람일');
+  const watched = cleanValue(section(body, '관람일')) || cleanValue(section(body, 'OTT 관람일'));
   const date = new Date(`${watched}T00:00:00Z`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(watched) || Number.isNaN(+date) || date.toISOString().slice(0, 10) !== watched) {
-    throw new Error(`#${number}: 관람일이 올바르지 않습니다: "${watched}"`);
+    throw new Error(`#${number}: 관람일(또는 OTT 관람일)이 올바르지 않습니다: "${watched}"`);
   }
   const text = section(body, '포스터');
   // Markdown 이미지, <img>, 한 줄 URL 중 먼저 나온 것을 사용한다.
