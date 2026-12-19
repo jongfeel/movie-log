@@ -18,9 +18,9 @@
 
 <!-- calendar:start -->
 
-## 2026 (15편)
+## 2026 (16편)
 
-### 12월 (8편)
+### 12월 (9편)
 
 <table>
 <tr><th width="110">일</th><th width="110">월</th><th width="110">화</th><th width="110">수</th><th width="110">목</th><th width="110">금</th><th width="110">토</th></tr>
@@ -38,7 +38,7 @@
 <td align="center" valign="top">7<br><a href="https://github.com/jongfeel/movie-log/issues/22"><img src="https://github.com/user-attachments/assets/8acf202a-1ba3-4123-8fe8-fe50cd1ce9c7" width="90" alt="뉘른베르크 (Nuremberg)"></a></td>
 <td align="center" valign="top">8<br><a href="https://github.com/jongfeel/movie-log/issues/23"><img src="https://github.com/user-attachments/assets/86a0f5da-09db-457d-8c6a-3416b1ba9d06" width="90" alt="완벽한 초대 (The Invite)"></a></td>
 <td align="center" valign="top">9<br><a href="https://github.com/jongfeel/movie-log/issues/25"><img src="https://github.com/user-attachments/assets/ddbe5206-1641-4d66-a4fb-126f4aed5966" width="90" alt="러브 와이파이 궁 (Wi-Fi Love in the Palace)"></a></td>
-<td align="center" valign="top">10</td>
+<td align="center" valign="top">10<br><a href="https://github.com/jongfeel/movie-log/issues/26"><img src="https://github.com/user-attachments/assets/3b8d23bf-7f90-4a00-ad7e-036f1a9b4e16" width="90" alt="유 캔 씨 에브리씽 (You Can See Everything)"></a></td>
 <td align="center" valign="top">11</td>
 <td align="center" valign="top">12</td>
 </tr>
