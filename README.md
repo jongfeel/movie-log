@@ -18,7 +18,7 @@
 
 <!-- calendar:start -->
 
-## 2026 (16편)
+## 2026 (17편)
 
 ### 12월 (9편)
 
@@ -71,7 +71,7 @@
 </tr>
 </table>
 
-### 11월 (7편)
+### 11월 (8편)
 
 <table>
 <tr><th width="110">일</th><th width="110">월</th><th width="110">화</th><th width="110">수</th><th width="110">목</th><th width="110">금</th><th width="110">토</th></tr>
@@ -95,7 +95,7 @@
 </tr>
 <tr>
 <td align="center" valign="top">15</td>
-<td align="center" valign="top">16</td>
+<td align="center" valign="top">16<br><a href="https://github.com/jongfeel/movie-log/issues/28"><img src="https://github.com/user-attachments/assets/2bae5d76-592a-40ca-81d9-16db2dae7bec" width="90" alt="폴2: 데드포인트 (Fall 2: Deadpoint)"></a></td>
 <td align="center" valign="top">17</td>
 <td align="center" valign="top">18</td>
 <td align="center" valign="top">19</td>
