@@ -18,9 +18,9 @@
 
 <!-- calendar:start -->
 
-## 2026 (17편)
+## 2026 (18편)
 
-### 12월 (9편)
+### 12월 (10편)
 
 <table>
 <tr><th width="110">일</th><th width="110">월</th><th width="110">화</th><th width="110">수</th><th width="110">목</th><th width="110">금</th><th width="110">토</th></tr>
@@ -39,7 +39,7 @@
 <td align="center" valign="top">8<br><a href="https://github.com/jongfeel/movie-log/issues/23"><img src="https://github.com/user-attachments/assets/86a0f5da-09db-457d-8c6a-3416b1ba9d06" width="90" alt="완벽한 초대 (The Invite)"></a></td>
 <td align="center" valign="top">9<br><a href="https://github.com/jongfeel/movie-log/issues/25"><img src="https://github.com/user-attachments/assets/ddbe5206-1641-4d66-a4fb-126f4aed5966" width="90" alt="러브 와이파이 궁 (Wi-Fi Love in the Palace)"></a></td>
 <td align="center" valign="top">10<br><a href="https://github.com/jongfeel/movie-log/issues/26"><img src="https://github.com/user-attachments/assets/3b8d23bf-7f90-4a00-ad7e-036f1a9b4e16" width="90" alt="유 캔 씨 에브리씽 (You Can See Everything)"></a></td>
-<td align="center" valign="top">11</td>
+<td align="center" valign="top">11<br><a href="https://github.com/jongfeel/movie-log/issues/29"><img src="https://github.com/user-attachments/assets/078b58d3-cb04-4731-b256-2d0f379b47c2" width="90" alt="마더 민, 붉은 마녀 (RED WOMAN)"></a></td>
 <td align="center" valign="top">12</td>
 </tr>
 <tr>
