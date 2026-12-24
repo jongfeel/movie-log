@@ -18,9 +18,9 @@
 
 <!-- calendar:start -->
 
-## 2026 (19편)
+## 2026 (20편)
 
-### 12월 (11편)
+### 12월 (12편)
 
 <table>
 <tr><th width="110">일</th><th width="110">월</th><th width="110">화</th><th width="110">수</th><th width="110">목</th><th width="110">금</th><th width="110">토</th></tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="center" valign="top">13</td>
 <td align="center" valign="top">14<br><a href="https://github.com/jongfeel/movie-log/issues/33"><img src="https://github.com/user-attachments/assets/b8fec9f6-ee69-4f96-a899-5d9d8923b5c7" width="90" alt="청어 (Blue Fish)"></a></td>
-<td align="center" valign="top">15</td>
+<td align="center" valign="top">15<br><a href="https://github.com/jongfeel/movie-log/issues/35"><img src="https://github.com/user-attachments/assets/3b6287e3-34e1-4f6e-96c6-f119a3e67125" width="90" alt="천년여우 (Millenium Actress)"></a></td>
 <td align="center" valign="top">16</td>
 <td align="center" valign="top">17</td>
 <td align="center" valign="top">18</td>
