@@ -18,9 +18,9 @@
 
 <!-- calendar:start -->
 
-## 2026 (21편)
+## 2026 (22편)
 
-### 12월 (13편)
+### 12월 (14편)
 
 <table>
 <tr><th width="110">일</th><th width="110">월</th><th width="110">화</th><th width="110">수</th><th width="110">목</th><th width="110">금</th><th width="110">토</th></tr>
@@ -47,7 +47,7 @@
 <td align="center" valign="top">14<br><a href="https://github.com/jongfeel/movie-log/issues/33"><img src="https://github.com/user-attachments/assets/b8fec9f6-ee69-4f96-a899-5d9d8923b5c7" width="90" alt="청어 (Blue Fish)"></a></td>
 <td align="center" valign="top">15<br><a href="https://github.com/jongfeel/movie-log/issues/35"><img src="https://github.com/user-attachments/assets/3b6287e3-34e1-4f6e-96c6-f119a3e67125" width="90" alt="천년여우 (Millenium Actress)"></a></td>
 <td align="center" valign="top">16<br><a href="https://github.com/jongfeel/movie-log/issues/40"><img src="https://github.com/user-attachments/assets/9567bb01-d07e-490f-855d-1cde39f794a0" width="90" alt="마우스 (Mouse)"></a></td>
-<td align="center" valign="top">17</td>
+<td align="center" valign="top">17<br><a href="https://github.com/jongfeel/movie-log/issues/43"><img src="https://github.com/user-attachments/assets/88289d1d-27b1-4654-b269-1007ffe1534a" width="90" alt="라라랜드 (La La Land)"></a><br><sub><code>OTT</code></sub></td>
 <td align="center" valign="top">18</td>
 <td align="center" valign="top">19</td>
 </tr>
@@ -173,6 +173,62 @@
 <td align="center" valign="top"></td>
 <td align="center" valign="top"></td>
 <td align="center" valign="top"></td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>2016 (1편)</b></summary>
+
+### 12월 (1편)
+
+<table>
+<tr><th width="110">일</th><th width="110">월</th><th width="110">화</th><th width="110">수</th><th width="110">목</th><th width="110">금</th><th width="110">토</th></tr>
+<tr>
+<td align="center" valign="top"></td>
+<td align="center" valign="top"></td>
+<td align="center" valign="top"></td>
+<td align="center" valign="top"></td>
+<td align="center" valign="top">1</td>
+<td align="center" valign="top">2</td>
+<td align="center" valign="top">3</td>
+</tr>
+<tr>
+<td align="center" valign="top">4</td>
+<td align="center" valign="top">5</td>
+<td align="center" valign="top">6</td>
+<td align="center" valign="top">7</td>
+<td align="center" valign="top">8</td>
+<td align="center" valign="top">9</td>
+<td align="center" valign="top">10</td>
+</tr>
+<tr>
+<td align="center" valign="top">11<br><a href="https://github.com/jongfeel/movie-log/issues/43"><img src="https://github.com/user-attachments/assets/88289d1d-27b1-4654-b269-1007ffe1534a" width="90" alt="라라랜드 (La La Land)"></a></td>
+<td align="center" valign="top">12</td>
+<td align="center" valign="top">13</td>
+<td align="center" valign="top">14</td>
+<td align="center" valign="top">15</td>
+<td align="center" valign="top">16</td>
+<td align="center" valign="top">17</td>
+</tr>
+<tr>
+<td align="center" valign="top">18</td>
+<td align="center" valign="top">19</td>
+<td align="center" valign="top">20</td>
+<td align="center" valign="top">21</td>
+<td align="center" valign="top">22</td>
+<td align="center" valign="top">23</td>
+<td align="center" valign="top">24</td>
+</tr>
+<tr>
+<td align="center" valign="top">25</td>
+<td align="center" valign="top">26</td>
+<td align="center" valign="top">27</td>
+<td align="center" valign="top">28</td>
+<td align="center" valign="top">29</td>
+<td align="center" valign="top">30</td>
+<td align="center" valign="top">31</td>
 </tr>
 </table>
 

@@ -1,5 +1,11 @@
 [
   {
+    "issue": 43,
+    "title": "라라랜드 (La La Land)",
+    "watched": "2016-12-11",
+    "poster": "https://github.com/user-attachments/assets/88289d1d-27b1-4654-b269-1007ffe1534a"
+  },
+  {
     "issue": 38,
     "title": "윗집사람들 (The People Upstairs)",
     "watched": "2025-12-12",
@@ -131,5 +137,12 @@
     "title": "마우스 (Mouse)",
     "watched": "2026-12-16",
     "poster": "https://github.com/user-attachments/assets/9567bb01-d07e-490f-855d-1cde39f794a0"
+  },
+  {
+    "issue": 43,
+    "title": "라라랜드 (La La Land)",
+    "watched": "2026-12-17",
+    "poster": "https://github.com/user-attachments/assets/88289d1d-27b1-4654-b269-1007ffe1534a",
+    "ott": true
   }
 ]
